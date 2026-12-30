@@ -1,0 +1,13 @@
+run_name,dataset,backbone,AAT,ACC,IAM,acc_mode,attr_style,best_epoch,coarse_AP,coarse_AUC,mAP@0.1,mAP@0.2,mAP@0.3,mAP@0.4,mAP@0.5,mAP_AVG,peak_vram_gib,elapsed_sec
+xd_clip_ab_base,xd,clip,False,False,False,dfs,default_gpt4_style,5,81.87,93.9,36.51,29.39,22.98,18.11,13.52,24.1,1.5573,212.89
+xd_clip_ab_aat,xd,clip,True,False,False,dfs,default_gpt4_style,5,81.97,93.94,36.84,29.53,22.73,18.11,13.46,24.14,1.5612,213.09
+xd_clip_ab_acc,xd,clip,False,True,False,dfs,default_gpt4_style,5,81.37,93.84,34.09,28.43,22.73,18.03,13.7,23.4,1.5577,413.11
+xd_clip_ab_iam,xd,clip,False,False,True,dfs,default_gpt4_style,5,82.25,94.14,33.27,26.75,20.45,15.78,12.01,21.65,1.8668,222.32
+xd_clip_ab_aat_acc,xd,clip,True,True,False,dfs,default_gpt4_style,5,80.79,93.77,34.07,27.85,22.02,17.58,13.47,23.0,1.5616,447.13
+xd_clip_ab_acc_iam,xd,clip,False,True,True,dfs,default_gpt4_style,5,81.0,93.85,31.59,24.3,18.12,14.02,11.29,19.86,1.8672,439.46
+xd_clip_full,xd,clip,True,True,True,dfs,default_gpt4_style,5,81.14,93.96,31.71,24.29,17.99,13.78,11.06,19.77,1.8718,449.07
+xd_clip_ab_kmeans,xd,clip,True,True,True,kmeans,default_gpt4_style,5,81.12,93.95,31.75,24.42,18.04,13.96,10.91,19.82,1.8718,521.71
+xd_clip_ab_deepseek,xd,clip,True,True,True,dfs,alt_llm_deepseek_style,5,81.15,93.96,31.49,24.2,17.7,13.7,10.84,19.59,1.8718,529.56
+xd_i3d_full,xd,i3d,True,True,True,dfs,default_gpt4_style,3,76.65,92.52,33.43,28.17,22.44,17.04,12.76,22.77,1.9444,2100.76
+ucf_clip_full,ucf,clip,True,True,True,dfs,default_gpt4_style,3,27.76,85.89,14.99,10.87,5.68,4.16,3.28,7.8,1.8796,1510.54
+ucf_i3d_full,ucf,i3d,True,True,True,dfs,default_gpt4_style,2,21.59,81.04,9.68,8.36,5.36,5.1,3.04,6.31,2.0218,2423.41

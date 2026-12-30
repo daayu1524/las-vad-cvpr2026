@@ -1,0 +1,56 @@
+{
+  "default_gpt4_style": {
+    "ucf": {
+      "normal": "regular surroundings, no chaotic elements, peaceful scene, ordinary daily activities",
+      "abuse": "cruel physical mistreatment, aggressive hitting or kicking, distressed victim, violent posture",
+      "arrest": "police officers restraining a suspect, handcuffs, patrol car lights, law enforcement takedown",
+      "arson": "deliberate fire ignition, spreading flames, rising dark smoke, burning buildings or vehicles",
+      "assault": "sudden physical attack, punching or kicking another person, person falling to the ground",
+      "burglary": "forced entry into locked premises, breaking doors or windows, intruder searching indoors at night",
+      "explosion": "flames, thick smoke, flying debris, damaged structures, bright flash at blast site",
+      "fighting": "multiple people exchanging punches and kicks, chaotic grappling, brawling crowd, physical altercation",
+      "roadAccidents": "colliding vehicles, abrupt car crash, overturned vehicle, scattered wreckage on roadway",
+      "robbery": "armed threat or coercion, snatching cash or valuables, victim raising hands, thief fleeing rapidly",
+      "shooting": "person aiming and firing a gun, muzzle flash, gunsmoke, people ducking or running in panic",
+      "shoplifting": "customer secretly concealing store merchandise into pockets or bag, furtive glancing, leaving unpaid",
+      "stealing": "swiftly snatching unattended property or vehicle, sneaky grabbing motion, rapid escape from scene",
+      "vandalism": "deliberately smashing property, breaking glass, spray painting graffiti, overturning objects"
+    },
+    "xd": {
+      "normal": "regular surroundings, no chaotic elements, peaceful scene",
+      "fighting": "people exchanging punches and kicks, intense physical brawl, grappling and tackling, aggressive clash",
+      "shooting": "person aiming and discharging a firearm, bright muzzle flash, gunsmoke, people taking cover in fear",
+      "riot": "large agitated crowd, chaotic street clashes, throwing objects, smoke and barricades, mass disorder",
+      "abuse": "violent physical mistreatment of a vulnerable person or animal, hitting, pushing, aggressive cruelty",
+      "car accident": "violent vehicle collision, skidding cars crashing, flying wreckage, damaged vehicles on the road",
+      "explosion": "flames, thick smoke, flying debris, damaged structures, bright flash at blast site"
+    }
+  },
+  "alt_llm_deepseek_style": {
+    "ucf": {
+      "normal": "calm everyday environment, steady pedestrian or vehicle motion, no conflict or hazard",
+      "abuse": "harsh physical cruelty directed at a helpless target, repeated striking, abusive body language",
+      "arrest": "uniformed officers subduing an individual, pinning down a suspect, applying handcuffs",
+      "arson": "intentional setting of fire, glowing embers turning into intense blaze, heavy smoke plume",
+      "assault": "unprovoked violent strike against a victim, sudden lunging attack, forceful knockdown",
+      "burglary": "prying open an entrance, sneaking through a broken window, ransacking private property",
+      "explosion": "sudden fiery blast, dense billowing smoke, shattered fragments hurled outward, blinding flash",
+      "fighting": "mutual combat between individuals, swinging fists, wrestling on the ground, turbulent scuffle",
+      "roadAccidents": "high-impact traffic crash, vehicles colliding at speed, skidding impact, broken car parts",
+      "robbery": "threatening someone with force to take money or goods, tense standoff, swift getaway",
+      "shooting": "firing a handgun or rifle, sudden flash from barrel, panicked bystanders fleeing gunfire",
+      "shoplifting": "hiding retail items inside clothing or bags while browsing aisles, evasive glances, walking out",
+      "stealing": "covertly taking someone else's belongings, quick hand grab, hurrying away with stolen item",
+      "vandalism": "wilful destruction of public or private fixtures, shattering windows, kicking or defacing surfaces"
+    },
+    "xd": {
+      "normal": "calm everyday environment, ordinary motion, peaceful background without danger",
+      "fighting": "close-quarters brawl, people punching and wrestling violently, chaotic scuffle",
+      "shooting": "brandishing and firing a weapon, muzzle blast, people fleeing or ducking under gunfire",
+      "riot": "unruly mob clashing in the streets, hurled projectiles, riot police, smoke and widespread chaos",
+      "abuse": "cruel striking or forceful mistreatment of a person or animal, violent intimidation",
+      "car accident": "severe automobile crash, vehicles smashing together, overturned car, scattered road debris",
+      "explosion": "violent detonation with fireball, thick dark smoke clouds, flying shrapnel, ruined structure"
+    }
+  }
+}
